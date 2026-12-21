@@ -1,0 +1,501 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Lt Digital Creations</title>
+<meta name="claude:search" content="Portfolio and blog for Lt Digital Creations, a freelance web designer and adult content creator. Black page with hot neon pink handwritten text. Visitors see selected work, services and blog posts, with separate About us and Contact us pages that include a project brief form for clients. Includes an 18+ notice. Also called a creator portfolio.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Kalam:wght@400;700&display=swap">
+<style>
+  /* Layout: one left-aligned column. Handwritten neon wordmark, a top nav (Work, Blog, Contact), work tiles, ruled blog rows, and a brief form for clients. Single dark look by choice. */
+  :root {
+    --bg: #000000;
+    --fg: #ff2e97;
+    --fg-dim: #d4388a;
+    --line: #4d1233;
+    --glow: rgba(255, 46, 151, 0.55);
+    --glow-soft: rgba(255, 46, 151, 0.28);
+    --font-display: "Caveat", "Segoe Script", "Bradley Hand", cursive;
+    --font-body: "Kalam", "Segoe Print", "Bradley Hand", cursive;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 1.1875rem;
+    line-height: 1.65;
+    margin: 0;
+    padding-block: 0 4rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .wrap { max-width: 50rem; margin: 0 auto; }
+  a { color: var(--fg); text-underline-offset: 0.25em; text-decoration-thickness: 1px; }
+  a:hover { text-shadow: 0 0 10px var(--glow); }
+  :focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; border-radius: 2px; }
+  [hidden] { display: none !important; }
+
+  .age-bar { border-bottom: 1px solid var(--line); font-size: 0.9375rem; color: var(--fg-dim); padding-block: 0.6rem; }
+  .age-bar strong { color: var(--fg); }
+
+  nav.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1.1rem; }
+  nav.top .mark { font-family: var(--font-display); font-weight: 700; font-size: 1.75rem; text-decoration: none; text-shadow: 0 0 8px var(--glow-soft); }
+  nav.top ul { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; font-size: 1.25rem; }
+  nav.top ul a { text-decoration: none; }
+  nav.top ul a:hover { text-decoration: underline; }
+
+  header.hero { padding-block: 2.5rem 3rem; border-bottom: 1px solid var(--line); }
+  .brand {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(3.4rem, 15vw, 7.5rem);
+    line-height: 0.9;
+    margin: 0;
+    text-wrap: balance;
+    text-shadow: 0 0 6px var(--glow), 0 0 22px var(--glow-soft), 0 0 48px var(--glow-soft);
+  }
+  .tagline { max-width: 34rem; margin: 1.5rem 0 1.75rem; color: var(--fg-dim); font-size: 1.3rem; }
+  .btn {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1;
+    color: var(--fg);
+    background: transparent;
+    border: 2px solid var(--fg);
+    border-radius: 6px;
+    padding: 0.6rem 1.4rem 0.7rem;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 0 14px var(--glow-soft), inset 0 0 12px var(--glow-soft);
+  }
+  .btn:hover { text-shadow: 0 0 10px var(--glow); box-shadow: 0 0 22px var(--glow), inset 0 0 16px var(--glow-soft); }
+  .btn.quiet { border-color: var(--line); box-shadow: none; font-size: 1.35rem; padding: 0.45rem 1rem 0.55rem; }
+  .btn.quiet:hover { border-color: var(--fg); }
+
+  section.block { padding-block: 3.25rem 0; scroll-margin-top: 1rem; }
+  h2.sec { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.4rem, 8vw, 3.5rem); line-height: 1; margin: 0 0 0.5rem; text-shadow: 0 0 6px var(--glow), 0 0 22px var(--glow-soft); }
+  .sec-intro { color: var(--fg-dim); max-width: 36rem; margin: 0 0 1.75rem; }
+
+  .page-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(3rem, 12vw, 5.5rem); line-height: 0.95; margin: 0 0 1rem; text-wrap: balance; text-shadow: 0 0 6px var(--glow), 0 0 22px var(--glow-soft), 0 0 48px var(--glow-soft); }
+  .page .block { padding-block: 2.5rem 0; }
+  .about-body { max-width: 40rem; }
+  .about-body p { margin: 0 0 1.2rem; }
+  .about-body h2 { font-family: var(--font-display); font-weight: 700; font-size: 2.2rem; line-height: 1.05; margin: 2rem 0 0.6rem; }
+  .about-body ul { padding-left: 1.25rem; margin: 0 0 1.5rem; }
+  .about-body li { margin-bottom: 0.4rem; }
+
+  .work-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; list-style: none; margin: 0; padding: 0; }
+  .work { border: 1.5px solid var(--fg); border-radius: 10px; padding: 1.25rem 1.25rem 1.4rem; box-shadow: 0 0 14px var(--glow-soft), inset 0 0 14px rgba(255, 46, 151, 0.12); min-width: 0; display: flex; flex-direction: column; gap: 0.4rem; }
+  .work .kind { font-size: 0.9375rem; color: var(--fg-dim); margin: 0; }
+  .work h3 { font-family: var(--font-display); font-weight: 700; font-size: 2rem; line-height: 1.05; margin: 0; }
+  .work p { margin: 0; }
+  .work .sample { font-size: 0.875rem; color: var(--fg-dim); }
+
+  .services { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+  .services li { border-top: 1px solid var(--line); padding-top: 1rem; min-width: 0; }
+  .services h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.9rem; margin: 0 0 0.4rem; }
+  .services ul { margin: 0; padding-left: 1.2rem; }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }
+  .chip { font: inherit; font-size: 1rem; color: var(--fg); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 0.15rem 1rem; cursor: pointer; }
+  .chip:hover { border-color: var(--fg); }
+  .chip[aria-pressed="true"] { border-color: var(--fg); box-shadow: 0 0 12px var(--glow-soft), inset 0 0 10px var(--glow-soft); }
+
+  .post-list { list-style: none; margin: 0; padding: 0; }
+  .post-row { border-top: 1px solid var(--line); padding-block: 1.5rem; }
+  .post-row:last-child { border-bottom: 1px solid var(--line); }
+  .meta { font-size: 0.95rem; color: var(--fg-dim); margin: 0 0 0.3rem; }
+  .post-row h3 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.05; margin: 0 0 0.4rem; text-wrap: balance; }
+  .post-row h3 a { text-decoration: none; }
+  .post-row h3 a:hover { text-shadow: 0 0 6px var(--glow), 0 0 20px var(--glow-soft); }
+  .post-row p { margin: 0; max-width: 40rem; }
+  .read-link { display: inline-block; margin-top: 0.6rem; }
+
+  .back { display: inline-block; margin: 2rem 0; }
+  article h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.6rem, 9vw, 4.25rem); line-height: 1; margin: 0 0 1.5rem; text-wrap: balance; text-shadow: 0 0 6px var(--glow), 0 0 22px var(--glow-soft); }
+  article .body { max-width: 40rem; }
+  article .body p { margin: 0 0 1.2rem; }
+  article .body h3 { font-family: var(--font-display); font-weight: 700; font-size: 2rem; margin: 2rem 0 0.6rem; }
+  article .body ul { padding-left: 1.25rem; margin: 0 0 1.25rem; }
+  article .body li { margin-bottom: 0.4rem; }
+
+  .contact-grid { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); align-items: start; }
+  .contact-grid > * { min-width: 0; }
+  .email-line { margin: 0 0 0.75rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; }
+  .email-line .addr { font-weight: 700; user-select: all; overflow-wrap: anywhere; }
+  form.brief { display: grid; gap: 1rem; }
+  form.brief label { display: grid; gap: 0.3rem; font-size: 1.0625rem; }
+  form.brief input, form.brief select, form.brief textarea {
+    font: inherit; color: var(--fg); background: #000; border: 1.5px solid var(--line); border-radius: 6px; padding: 0.55rem 0.75rem; width: 100%;
+  }
+  form.brief input:focus, form.brief select:focus, form.brief textarea:focus { border-color: var(--fg); outline: none; box-shadow: 0 0 12px var(--glow-soft); }
+  form.brief textarea { min-height: 7.5rem; resize: vertical; }
+  .brief-out { margin-top: 1.25rem; display: grid; gap: 0.75rem; }
+  .brief-out textarea { font: inherit; font-size: 1rem; color: var(--fg); background: #000; border: 1.5px solid var(--fg); border-radius: 6px; padding: 0.75rem; width: 100%; min-height: 10rem; }
+  .status { margin: 0; color: var(--fg-dim); min-height: 1.6em; }
+
+  footer { border-top: 1px solid var(--line); margin-top: 3.5rem; padding-top: 1.5rem; font-size: 1rem; color: var(--fg-dim); }
+  footer p { margin: 0 0 0.4rem; max-width: 38rem; }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+
+<div class="age-bar"><div class="wrap"><strong>18+ only.</strong> This site is for adults. If you are under 18, please leave.</div></div>
+
+<div class="wrap">
+  <nav class="top" aria-label="Main">
+    <a class="mark" href="#">Lt Digital Creations</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#about">About us</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ul>
+  </nav>
+</div>
+
+<div id="home">
+  <header class="hero">
+    <div class="wrap">
+      <h1 class="brand">Lt Digital<br>Creations</h1>
+      <p class="tagline">Web design and adult content creation. Take a look at my work, then tell me what you need.</p>
+      <a class="btn" href="#contact">Work with me</a>
+    </div>
+  </header>
+
+  <section class="block wrap" id="work" aria-labelledby="work-h">
+    <h2 class="sec" id="work-h">Work</h2>
+    <p class="sec-intro">A few projects I have built. Click a tile to learn more once links are added.</p>
+    <ul class="work-grid" id="work-grid"></ul>
+  </section>
+
+  <section class="block wrap" id="services" aria-labelledby="services-h">
+    <h2 class="sec" id="services-h">What I do</h2>
+    <ul class="services">
+      <li>
+        <h3>Web design</h3>
+        <ul>
+          <li>Websites and blogs for creators and small businesses</li>
+          <li>Landing pages and link pages</li>
+          <li>Mobile-friendly layouts that load fast</li>
+          <li>Updates and ongoing site care</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Content creation</h3>
+        <ul>
+          <li>Original adult content for fans and subscribers, 18+ only</li>
+          <li>Behind-the-scenes updates on the blog</li>
+          <li>Brand collaborations on request</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section class="block wrap" id="blog" aria-labelledby="blog-h">
+    <h2 class="sec" id="blog-h">Blog</h2>
+    <p class="sec-intro">Updates, creator tips and notes on web design and staying safe online.</p>
+    <div id="blog-list"></div>
+  </section>
+
+  <section class="block wrap" id="home-cta" aria-label="Get in touch">
+    <h2 class="sec">Let's talk</h2>
+    <p class="sec-intro">Have a project or a question? Tell me about it and I will get back to you.</p>
+    <a class="btn" href="#contact">Contact us</a>
+    <a class="btn quiet" href="#about" style="margin-left:0.75rem">About us</a>
+  </section>
+</div>
+
+<div id="about-view" class="wrap page" hidden>
+  <section class="block" aria-labelledby="about-h">
+    <h1 class="page-title" id="about-h">About us</h1>
+    <div class="about-body" id="about-body"></div>
+    <p><a class="btn" href="#contact">Work with me</a></p>
+  </section>
+</div>
+
+<div id="contact-view" class="wrap page" hidden>
+  <section class="block" aria-labelledby="contact-h">
+    <h1 class="page-title" id="contact-h">Contact us</h1>
+    <p class="sec-intro">Have a project or a question? Tell me a bit about it below and I will get back to you.</p>
+    <div class="contact-grid">
+      <div id="contact-info"></div>
+      <div>
+        <form class="brief" id="brief-form" novalidate>
+          <label for="f-name">Your name
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </label>
+          <label for="f-email">Your email
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </label>
+          <label for="f-type">What do you need?
+            <select id="f-type" name="type">
+              <option>A new website</option>
+              <option>Changes to my current site</option>
+              <option>Content or a collaboration</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label for="f-msg">Tell me about it
+            <textarea id="f-msg" name="msg" required></textarea>
+          </label>
+          <button class="btn" type="submit">Write my message</button>
+          <p class="status" id="form-status" role="status"></p>
+        </form>
+        <div class="brief-out" id="brief-out" hidden>
+          <label for="brief-text">Your message, ready to send</label>
+          <textarea id="brief-text" readonly></textarea>
+          <div><button class="btn quiet" type="button" id="copy-btn">Copy message</button></div>
+          <p class="status" id="copy-status" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="post-view" class="wrap" hidden></div>
+
+<footer class="wrap">
+  <p><a href="#about">About us</a> &nbsp;&middot;&nbsp; <a href="#contact">Contact us</a></p>
+  <p>Lt Digital Creations is a freelance web design and adult content creator brand. Everything here is for viewers 18 and older.</p>
+  <p>&copy; 2026 Lt Digital Creations. All rights reserved.</p>
+</footer>
+
+<script>
+  // ---- Edit these three lists to change what the site shows. ----
+
+  // Put your real email and links here. Leave email empty until you are ready to show it.
+  var CONTACT = { email: "", links: [] }; // links example: [{ label: "Instagram", url: "https://..." }]
+
+  // About us page. "p" is a paragraph, "h" a subheading, "ul" a bulleted list. Edit this to tell your own story.
+  var ABOUT = [
+    { p: "Lt Digital Creations is a one-person studio that does two things: it builds websites, and it makes adult content for fans who are 18 and older." },
+    { p: "Having both sides under one roof means I understand what creators need from a website because I need the same things myself: a clear home for the brand, pages that load fast on a phone, and tools that keep accounts and visitors safe." },
+    { h: "What I care about" },
+    { ul: ["Clear design that looks good and is easy to use", "Honest communication and realistic timelines", "Privacy and online safety for creators and their clients", "Respect for every client and every fan"] },
+    { h: "Working together" },
+    { p: "If you need a website, a refresh for an existing one, or want to talk about a collaboration, head to the contact page and send me a short message. I read every one." }
+  ];
+
+  // Work tiles. Add "url" to turn a tile into a link. Remove "sample: true" once a tile shows a real project.
+  var WORK = [
+    { title: "Lt Digital Creations", kind: "Creator website", text: "This site: a black and neon pink portfolio and blog for an adult content creator, with an age notice and a client contact section. Built to load fast on a phone." },
+    { title: "Sample project", kind: "Web design", text: "Add a short description of a site you built, who it was for and what it does.", sample: true },
+    { title: "Sample project", kind: "Landing page", text: "Add a short description of a landing page or link page you designed.", sample: true }
+  ];
+
+  // Blog posts, newest first. "body" items are paragraphs; { h: "..." } is a subheading and { ul: [...] } a bulleted list.
+  var POSTS = [
+    {
+      slug: "post-welcome", title: "Welcome to the blog", date: "2026-12-20", tag: "Updates",
+      summary: "What this blog is for, what you can expect here, and how often new posts go up.",
+      body: [
+        "Welcome to the Lt Digital Creations blog. This is the home for longer updates, behind-the-scenes notes, and what goes into running a creator business day to day.",
+        "Expect a mix of posts. Some will be about how content gets planned and made. Some will be about the web design and security side of the work, since this site is built and maintained by the same person who makes the content.",
+        { h: "What you will find here" },
+        { ul: ["Updates on new releases and projects", "Creator tips on planning, scheduling and staying consistent", "Notes on web design and online safety for creators"] },
+        "New posts go up when there is something worth saying, not on a fixed clock. Check back soon."
+      ]
+    },
+    {
+      slug: "post-planning-a-content-week", title: "How I plan a content week", date: "2026-12-14", tag: "Creator tips",
+      summary: "A simple weekly rhythm for batching shoots, editing and posting without burning out.",
+      body: [
+        "Consistency beats intensity. The weeks that go best are the ones where the work is split into clear blocks instead of squeezed into one long scramble.",
+        { h: "A simple weekly rhythm" },
+        { ul: ["Monday: plan the week, list what needs to be shot and what needs to be posted", "Tuesday and Wednesday: shooting and batch recording", "Thursday: editing, captions and scheduling", "Friday: reply to messages and review what performed well", "Weekend: rest, with one light post queued"] },
+        "Batching is the biggest change. Setting up lights, outfits and backdrops once and shooting several pieces back to back saves hours compared with setting up for every single post.",
+        "Schedule posts ahead whenever the platform allows it. A queue of finished content takes the pressure off the days when you are tired or sick."
+      ]
+    },
+    {
+      slug: "post-creator-site-basics", title: "Why every creator needs their own website", date: "2026-12-08", tag: "Web & security",
+      summary: "Platforms change their rules and algorithms. A site you own gives you a stable home for your brand.",
+      body: [
+        "Social and subscription platforms are useful, but you are renting space on them. Rules change, accounts get restricted and reach rises and falls without warning. A website you own is the one place no one can switch off.",
+        { h: "What a creator site needs" },
+        { ul: ["A clear name, a short description and a visible 18+ notice", "Links to every place people can follow or subscribe", "A blog or news page, so there is always something fresh to read", "Fast loading and a layout that works on a phone, since most visitors arrive on one"] },
+        "You do not need anything fancy to start. A clean page with your brand colors, your links and a few posts is enough, and you can grow it over time."
+      ]
+    },
+    {
+      slug: "post-staying-safe-online", title: "Staying safe online as a creator", date: "2026-12-01", tag: "Web & security",
+      summary: "Practical habits that protect your accounts, your email and your privacy.",
+      body: [
+        "Creators are common targets for account takeovers and scams, so a few habits are worth building early.",
+        { h: "Habits that make a real difference" },
+        { ul: ["Use a different password for every account, and keep them in a password manager", "Turn on two-factor authentication everywhere it is offered, preferably with an authenticator app instead of text messages", "Use a separate email address for your creator business, apart from your personal one", "Be suspicious of any message that creates urgency or asks you to log in through a link; go to the site directly instead", "Keep your devices and apps updated"] },
+        "Think about what your photos and posts reveal, too. Background details, reflections and metadata can give away more than you intend, so check before you upload.",
+        "None of this takes long to set up, and it can save you from a very bad week later."
+      ]
+    }
+  ];
+
+  // ---- Page code ----
+  var TAGS = ["All", "Updates", "Creator tips", "Web & security"];
+  var activeTag = "All";
+  var home = document.getElementById("home");
+  var postView = document.getElementById("post-view");
+  var SECTION_IDS = ["work", "services", "blog"];
+  var aboutView = document.getElementById("about-view");
+  var contactView = document.getElementById("contact-view");
+
+  function renderAbout() {
+    document.getElementById("about-body").innerHTML = ABOUT.map(function (b) {
+      if (b.p) return "<p>" + esc(b.p) + "</p>";
+      if (b.h) return "<h2>" + esc(b.h) + "</h2>";
+      return "<ul>" + b.ul.map(function (li) { return "<li>" + esc(li) + "</li>"; }).join("") + "</ul>";
+    }).join("");
+  }
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function fmtDate(iso) {
+    return new Date(iso + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  }
+  function minutes(p) {
+    var n = p.body.map(function (b) { return typeof b === "string" ? b : (b.h || (b.ul || []).join(" ")); }).join(" ").split(/\s+/).length;
+    return Math.max(1, Math.round(n / 200)) + " min read";
+  }
+
+  function renderWork() {
+    document.getElementById("work-grid").innerHTML = WORK.map(function (w) {
+      var title = w.url ? '<a href="' + esc(w.url) + '">' + esc(w.title) + "</a>" : esc(w.title);
+      return '<li class="work"><p class="kind">' + esc(w.kind) + "</p><h3>" + title + "</h3><p>" + esc(w.text) + "</p>" +
+        (w.sample ? '<p class="sample">Sample tile</p>' : "") + "</li>";
+    }).join("");
+  }
+
+  function renderBlog() {
+    var shown = POSTS.filter(function (p) { return activeTag === "All" || p.tag === activeTag; });
+    var chips = TAGS.map(function (t) {
+      return '<li><button class="chip" type="button" data-tag="' + esc(t) + '" aria-pressed="' + (t === activeTag) + '">' + esc(t) + "</button></li>";
+    }).join("");
+    var rows = shown.map(function (p) {
+      return '<li class="post-row"><p class="meta">' + fmtDate(p.date) + " &middot; " + esc(p.tag) + " &middot; " + minutes(p) + "</p>" +
+        '<h3><a href="#' + p.slug + '">' + esc(p.title) + "</a></h3><p>" + esc(p.summary) + "</p>" +
+        '<a class="read-link" href="#' + p.slug + '">Read post &rarr;</a></li>';
+    }).join("");
+    document.getElementById("blog-list").innerHTML =
+      '<ul class="filters" aria-label="Filter posts by topic">' + chips + "</ul>" +
+      (shown.length ? '<ul class="post-list">' + rows + "</ul>" : '<p class="sec-intro">No posts in this topic yet.</p>');
+  }
+
+  function renderContact() {
+    var out = "";
+    if (CONTACT.email) {
+      out += '<p class="email-line"><span class="addr" id="addr">' + esc(CONTACT.email) + '</span> <button class="btn quiet" type="button" id="copy-addr">Copy email</button></p>' +
+        '<p class="sec-intro">Write your message with the form, then send it to this address.</p>';
+    } else {
+      out += '<p class="sec-intro">My email address and links will be listed here soon. In the meantime, write your message with the form and keep it ready to send.</p>';
+    }
+    if (CONTACT.links && CONTACT.links.length) {
+      out += "<ul class=\"services\" style=\"grid-template-columns:1fr\">" + CONTACT.links.map(function (l) {
+        return '<li><a href="' + esc(l.url) + '">' + esc(l.label) + "</a></li>";
+      }).join("") + "</ul>";
+    }
+    document.getElementById("contact-info").innerHTML = out;
+  }
+
+  function renderPost(p) {
+    document.title = p.title + " | Lt Digital Creations";
+    var body = p.body.map(function (b) {
+      if (typeof b === "string") return "<p>" + esc(b) + "</p>";
+      if (b.h) return "<h3>" + esc(b.h) + "</h3>";
+      return "<ul>" + b.ul.map(function (li) { return "<li>" + esc(li) + "</li>"; }).join("") + "</ul>";
+    }).join("");
+    postView.innerHTML = '<article><a class="back" href="#blog">&larr; Back to the blog</a>' +
+      '<p class="meta">' + fmtDate(p.date) + " &middot; " + esc(p.tag) + " &middot; " + minutes(p) + "</p>" +
+      "<h1>" + esc(p.title) + '</h1><div class="body">' + body + "</div></article>";
+  }
+
+  function route() {
+    var h = location.hash.slice(1);
+    var post = POSTS.filter(function (p) { return p.slug === h; })[0];
+    home.hidden = true; postView.hidden = true; aboutView.hidden = true; contactView.hidden = true;
+    if (post) {
+      renderPost(post);
+      postView.hidden = false;
+      window.scrollTo(0, 0);
+      return;
+    }
+    if (h === "about") {
+      document.title = "About us | Lt Digital Creations";
+      aboutView.hidden = false; window.scrollTo(0, 0);
+      return;
+    }
+    if (h === "contact") {
+      document.title = "Contact us | Lt Digital Creations";
+      contactView.hidden = false; window.scrollTo(0, 0);
+      return;
+    }
+    document.title = "Lt Digital Creations";
+    home.hidden = false;
+    if (SECTION_IDS.indexOf(h) >= 0) {
+      var el = document.getElementById(h);
+      if (el) el.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+
+  function copyText(text, statusEl, source) {
+    var done = function () { statusEl.textContent = "Copied."; };
+    var fallback = function () {
+      if (source) { source.focus(); source.select(); }
+      statusEl.textContent = "Press Ctrl+C (or Cmd+C) to copy the selected text.";
+    };
+    try {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } catch (e) { fallback(); }
+  }
+
+  document.getElementById("blog-list").addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".chip") : null;
+    if (btn) { activeTag = btn.getAttribute("data-tag"); renderBlog(); }
+  });
+
+  document.getElementById("contact-info").addEventListener("click", function (e) {
+    if (e.target && e.target.id === "copy-addr") {
+      var span = document.getElementById("addr");
+      var status = document.getElementById("copy-status");
+      copyText(CONTACT.email, status, null);
+      if (document.getElementById("brief-out").hidden) {
+        var range = document.createRange(); range.selectNodeContents(span);
+        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      }
+    }
+  });
+
+  document.getElementById("brief-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("f-name").value.trim();
+    var email = document.getElementById("f-email").value.trim();
+    var type = document.getElementById("f-type").value;
+    var msg = document.getElementById("f-msg").value.trim();
+    var status = document.getElementById("form-status");
+    if (!name || !email || !msg) { status.textContent = "Please fill in your name, email and message."; return; }
+    if (email.indexOf("@") < 1) { status.textContent = "That email address looks incomplete."; return; }
+    status.textContent = "";
+    var text = "Hi, I found you through Lt Digital Creations.\n\nName: " + name + "\nEmail: " + email + "\nI need: " + type + "\n\n" + msg;
+    document.getElementById("brief-text").value = text;
+    var out = document.getElementById("brief-out");
+    out.hidden = false;
+    document.getElementById("copy-status").textContent = CONTACT.email ? "Copy this and send it to " + CONTACT.email + "." : "Copy this and send it once my email is listed.";
+    out.scrollIntoView({ block: "nearest" });
+  });
+
+  document.getElementById("copy-btn").addEventListener("click", function () {
+    var ta = document.getElementById("brief-text");
+    copyText(ta.value, document.getElementById("copy-status"), ta);
+  });
+
+  renderWork(); renderBlog(); renderAbout(); renderContact();
+  window.addEventListener("hashchange", route);
+  route();
+</script>
+
+</body></html>
